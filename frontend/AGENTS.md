@@ -40,3 +40,13 @@ Run typecheck + lint + test before declaring any task done, plus your module's m
 - Responsive by default: mobile portrait first, then tablet/desktop — no fixed page widths; grids and flex rows collapse to one column on narrow screens.
 - Accessibility is not optional: keyboard-operable controls, visible focus states, `aria-*` where the visual alone does not carry the meaning. The board must be playable by keyboard (F2's docs specify how).
 - Check the exact `next` version in `package.json` before using newer APIs — App Router behavior differs across major versions. When unsure, consult the versioned docs (https://nextjs.org/docs) rather than training data.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
